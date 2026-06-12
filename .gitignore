@@ -1,0 +1,18 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.log
+
+## Sensitive config — copy appsettings.example.json and rename to appsettings.json locally
+appsettings.Development.json
+
+## Build output
+publish/
+*.nupkg
+
+## OS
+.DS_Store
+Thumbs.db
